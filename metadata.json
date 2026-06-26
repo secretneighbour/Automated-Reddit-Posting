@@ -1,0 +1,6 @@
+{
+  "name": "Reddit News Bot",
+  "description": "An automated bot to fetch, filter, and schedule news articles for posting to Reddit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
