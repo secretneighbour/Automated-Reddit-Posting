@@ -1,6 +1,6 @@
 # Reddit News Bot
 
-**Repository:** [https://github.com/secretneighbour/Reddit-news-bot](https://github.com/secretneighbour/Reddit-news-bot)
+**Repository:** [https://github.com/secretneighbour/Reddit-news-bot](https://github.com/secretneighbour/Automated-Reddit-Posting)
 
 This directory contains the dedicated Node.js backend server for the Reddit News Bot application. This server handles all communication with external services like the Reddit API and RSS feeds, making the application self-contained and reliable.
 
